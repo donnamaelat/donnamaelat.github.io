@@ -982,7 +982,7 @@ ul {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 5%;
+  object-position: center 15%;
   display: block;
 }
 .about-img-tag {
@@ -1740,4 +1740,15 @@ ul {
 
 .glass-modal .project-desc {
   color: var(--text-mid) !important;
+}
+.project-card .project-card-body img.activity-qr {
+  display: block;
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  margin: 0;
+  z-index: 2;
+  border-radius: var(--radius-sm);
 }
